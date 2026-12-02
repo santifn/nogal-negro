@@ -1,0 +1,22 @@
+{
+  "name": "Nogal Negro · Sistema de gestión",
+  "short_name": "Nogal Negro",
+  "description": "Cobros, cuentas, clientes y lotes de la Urbanización Nogal Negro.",
+  "lang": "es-AR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f4e3d",
+  "theme_color": "#1f4e3d",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Cobrar", "short_name": "Cobrar", "url": "./#cobro", "icons": [{ "src": "iconos/icono-192.png", "sizes": "192x192" }] },
+    { "name": "Clientes", "short_name": "Clientes", "url": "./#clientes", "icons": [{ "src": "iconos/icono-192.png", "sizes": "192x192" }] }
+  ]
+}
